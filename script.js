@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const professions = [
         'Web Applications.',
         'Smart Systems.',
-        'OCR Solutions.',
+        'Generated Videos.',
         'React Experiences.',
         'ML-Powered Tools.'
     ];
