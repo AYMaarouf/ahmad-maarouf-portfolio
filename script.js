@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
        ========================================================================== */
     const progressBar = document.getElementById('scroll-progress');
     const header = document.querySelector('.header');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = document.querySelectorAll('.nav-link, .header-contact[href="#contact"]');
     const sections = document.querySelectorAll('section');
 
     window.addEventListener('scroll', () => {
@@ -106,10 +106,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (currentSectionId) {
             navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${currentSectionId}`) {
-                    link.classList.add('active');
-                }
+                const active = link.hash === `#${currentSectionId}`;
+                link.classList.toggle('active', active);
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
             });
         }
     });
