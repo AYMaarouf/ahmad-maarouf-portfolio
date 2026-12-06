@@ -4,6 +4,12 @@ A personal portfolio website built with HTML, CSS, and JavaScript.
 
 ## Selected software projects
 
+### 3PPharma website
+
+I built the 3PPharma company website, including its product catalog and product search.
+
+[Visit 3ppharma.com.lb](https://www.3ppharma.com.lb/)
+
 ### Attendance and payroll
 
 My work spans a Delphi desktop application backed by PostgreSQL, a Flutter employee app, and a TypeScript mobile API. It also includes a utility for synchronizing attendance logs and a Python service for connecting to attendance devices.
