@@ -2,6 +2,32 @@
 
 A personal portfolio website built with HTML, CSS, and JavaScript.
 
+## Selected software projects
+
+### Attendance and payroll
+
+My work spans a Delphi desktop application backed by PostgreSQL, a Flutter employee app, and a TypeScript mobile API. It also includes a utility for synchronizing attendance logs and a Python service for connecting to attendance devices.
+
+[Try the attendance review demo](https://aymaarouf.github.io/operations-demos/#attendance-heading)
+
+### Point of sale
+
+My work spans a FastAPI backend, a React frontend, and a Flutter mobile app. The POS system handles checkout, invoicing, and stock and payment workflows.
+
+[Try the POS checkout demo](https://aymaarouf.github.io/operations-demos/#pos-heading)
+
+### Sushi Bom digital menu
+
+A mobile-friendly restaurant menu website.
+
+[View the menu](https://sushibom.vercel.app)
+
+### Office tools
+
+My Delphi projects also include document archiving and invoice generation with printable reports.
+
+The attendance and POS demos use fictional data. Source repositories for these business applications are private.
+
 ## Files
 
 - `index.html` — main portfolio page
