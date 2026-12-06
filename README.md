@@ -32,11 +32,13 @@ The walkthroughs use screens captured from the apps running against local test d
 
 ## Video Generation
 
-A playable sample from my creative work, generated with Runway Gen-4 Turbo.
+### MaaroufGen
 
-[![Preview of the AI-generated scene](assets/video-generation-poster.jpg)](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation)
+I built a local Windows desktop video generator with a React interface, a Node.js backend, and an FFmpeg export pipeline. It supports prompt-based generation, reference frames, and multi-shot projects. The preview below is a silent excerpt from a completed MaaroufGen export.
 
-[Watch the demo](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation) · [MP4 in this repository](assets/video-generation-demo.mp4)
+[![Preview of the MaaroufGen export](assets/maaroufgen-poster.jpg)](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation)
+
+[Watch the demo](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation) · [MP4 in this repository](assets/maaroufgen-demo.mp4)
 
 ## Files
 
