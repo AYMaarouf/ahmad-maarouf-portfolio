@@ -139,6 +139,7 @@ button, input, textarea {
 
 /* Scroll Progress Bar */
 #scroll-progress {
+    pointer-events: none;
     position: fixed;
     top: 0;
     left: 0;
@@ -1563,11 +1564,11 @@ html { scroll-padding-top: 5.75rem; }
 .hero-title { font-size: clamp(2.95rem, 6vw, 5.2rem); line-height: 1.06; letter-spacing: -.055em; }
 .hero-description { max-width: 37rem; }
 .hero-buttons { flex-wrap: wrap; gap: .75rem; }
-.hero-content > * { animation: fadeIn .65s cubic-bezier(.2, .65, .3, 1) both; }
-.hero-title { animation-delay: .08s; }
-.hero-description { animation-delay: .16s; }
-.hero-buttons { animation-delay: .24s; }
-.hero-image-container { animation: fadeIn .8s .12s ease-out both; }
+.play-intro .hero-content > * { animation: fadeIn .55s cubic-bezier(.2, .65, .3, 1) 1 both; }
+.play-intro .hero-content > .hero-title { animation-delay: .06s; }
+.play-intro .hero-content > .hero-description { animation-delay: .12s; }
+.play-intro .hero-content > .hero-buttons { animation-delay: .18s; }
+.play-intro .hero-image-container { animation: fadeIn .65s .08s ease-out 1 both; }
 .hero-image-container::before {
     content: "";
     position: absolute;
@@ -1608,7 +1609,9 @@ html { scroll-padding-top: 5.75rem; }
         mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
         mask-composite: exclude;
         opacity: 0;
-        animation: portrait-trace 2.2s .45s ease-in-out;
+    }
+    .play-intro .avatar-border::after {
+        animation: portrait-trace 1.65s .28s cubic-bezier(.3, .1, .25, 1) 1;
     }
 }
 
@@ -1709,7 +1712,7 @@ html { scroll-padding-top: 5.75rem; }
         transition-duration: .01ms !important;
     }
     .scroll-reveal.will-reveal:not(.active) { opacity: 1; transform: none; }
-    .hero-content > *, .hero-image-container, .avatar-border::after { animation: none; }
+    .play-intro .hero-content > *, .play-intro .hero-image-container, .play-intro .avatar-border::after { animation: none; }
     .project-card.show { animation: none; }
     .project-card:hover, .project-action:hover span, .btn-primary:hover { translate: none; }
     .project-card:hover .project-art img { scale: 1; }
@@ -1789,8 +1792,6 @@ html { scroll-padding-top: 5.75rem; }
 .header-contact:hover, .header-contact.active { border-color: var(--primary); }
 .header-contact svg { width: 18px; height: 18px; }
 .walkthrough-nav-actions .project-live-link { margin: 0; }
-
-#contact:target { opacity: 1; transform: none; }
 
 @media (max-width: 640px) {
     .skills-summary { grid-template-columns: minmax(0, 1fr); }

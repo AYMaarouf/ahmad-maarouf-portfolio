@@ -9,6 +9,18 @@ document.addEventListener('DOMContentLoaded', () => {
     document.documentElement.setAttribute('data-theme', currentTheme);
     document.documentElement.setAttribute('data-accent', currentAccent);
 
+    const hero = document.getElementById('hero');
+    if (hero && !location.hash && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        try {
+            if (!sessionStorage.getItem('portfolio-hero-intro-seen')) {
+                sessionStorage.setItem('portfolio-hero-intro-seen', 'true');
+                hero.classList.add('play-intro');
+            }
+        } catch {
+            // Keep the hero static when the browser blocks session storage.
+        }
+    }
+
     // Sync active states on customizer UI
     const themeBtn = document.getElementById('theme-toggle');
     const accentBtns = document.querySelectorAll('.accent-btn');
