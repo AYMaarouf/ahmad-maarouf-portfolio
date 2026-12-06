@@ -22,10 +22,6 @@ A mobile-friendly restaurant menu website.
 
 [View the menu](https://sushibom.vercel.app)
 
-### Office tools
-
-My Delphi projects also include document archiving and invoice generation with printable reports.
-
 The attendance and POS demos use fictional data. Source repositories for these business applications are private.
 
 ## Files
