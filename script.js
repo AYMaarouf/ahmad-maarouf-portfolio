@@ -198,8 +198,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
             projectCards.forEach(card => {
                 const show = button.dataset.filter === 'all' || card.dataset.category === button.dataset.filter;
+                const entering = card.hidden && show;
                 card.hidden = !show;
-                card.classList.toggle('show', show);
+                card.classList.toggle('show', entering);
             });
         });
     });
