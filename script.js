@@ -92,10 +92,10 @@ document.addEventListener('DOMContentLoaded', () => {
        ========================================================================== */
     const progressBar = document.getElementById('scroll-progress');
     const header = document.querySelector('.header');
-    const navLinks = document.querySelectorAll('.nav-link, .header-contact[href="#contact"]');
-    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('#navbar .nav-link');
+    const sections = Array.from(navLinks, link => document.getElementById(link.hash.slice(1))).filter(Boolean);
 
-    window.addEventListener('scroll', () => {
+    const syncScrollState = () => {
         // 1. Scroll Progress Bar
         const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
         if (progressBar && windowHeight > 0) {
@@ -107,24 +107,23 @@ document.addEventListener('DOMContentLoaded', () => {
         header?.classList.toggle('scrolled', window.scrollY > 50);
 
         // 3. Navigation link highlighting based on active section
-        let currentSectionId = '';
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - 100;
-            const sectionHeight = section.offsetHeight;
-            if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                currentSectionId = section.getAttribute('id');
-            }
-        });
+        const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        // The last section can be visible even when the page ends before its anchor reaches the top.
+        const atBottom = windowHeight > 0 && window.scrollY >= windowHeight - 2;
+        const currentSection = atBottom
+            ? sections.at(-1)
+            : sections.findLast(section => section.getBoundingClientRect().top <= scrollPadding + 2) || sections[0];
 
-        if (currentSectionId) {
-            navLinks.forEach(link => {
-                const active = link.hash === `#${currentSectionId}`;
-                link.classList.toggle('active', active);
-                if (active) link.setAttribute('aria-current', 'location');
-                else link.removeAttribute('aria-current');
-            });
-        }
-    });
+        navLinks.forEach(link => {
+            const active = link.hash === `#${currentSection?.id}`;
+            link.classList.toggle('active', active);
+            if (active) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+        });
+    };
+    window.addEventListener('scroll', syncScrollState, { passive: true });
+    window.addEventListener('resize', syncScrollState);
+    syncScrollState();
 
     /* ==========================================================================
        MOBILE MENU HAMBURGER NAVIGATION

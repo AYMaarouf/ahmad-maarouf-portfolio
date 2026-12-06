@@ -1608,17 +1608,14 @@ html { scroll-padding-top: 5.75rem; }
             var(--primary) 318deg, var(--secondary, #ec4899) 342deg, transparent 360deg);
         mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
         mask-composite: exclude;
-        opacity: 0;
-    }
-    .play-intro .avatar-border::after {
-        animation: portrait-trace 1.65s .28s cubic-bezier(.3, .1, .25, 1) 1;
+        opacity: .85;
+        animation: portrait-trace 6s linear infinite;
     }
 }
 
 @keyframes portrait-trace {
-    from { --portrait-trace-angle: -60deg; opacity: 0; }
-    18%, 78% { opacity: 1; }
-    to { --portrait-trace-angle: 300deg; opacity: 0; }
+    from { --portrait-trace-angle: -60deg; }
+    to { --portrait-trace-angle: 300deg; }
 }
 
 .profile-avatar { display: block; border-radius: var(--radius-md); }
@@ -1712,7 +1709,7 @@ html { scroll-padding-top: 5.75rem; }
         transition-duration: .01ms !important;
     }
     .scroll-reveal.will-reveal:not(.active) { opacity: 1; transform: none; }
-    .play-intro .hero-content > *, .play-intro .hero-image-container, .play-intro .avatar-border::after { animation: none; }
+    .play-intro .hero-content > *, .play-intro .hero-image-container, .avatar-border::after { animation: none; }
     .project-card.show { animation: none; }
     .project-card:hover, .project-action:hover span, .btn-primary:hover { translate: none; }
     .project-card:hover .project-art img { scale: 1; }
