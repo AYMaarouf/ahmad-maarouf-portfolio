@@ -22,11 +22,11 @@ I built the Flutter employee app and its TypeScript API for reviewing time recor
 
 [Watch the Attendance Mobile walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#attendance-mobile)
 
-### Zad point of sale
+### POS Demo
 
 My work spans a FastAPI backend, a React frontend, and a Flutter mobile app. The POS system handles checkout, invoicing, and stock and payment workflows.
 
-[Watch the desktop web app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#zad-web) · [Watch the Flutter salesman app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#zad-mobile)
+[Watch the desktop web app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#pos-web) · [Watch the Flutter salesman app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#pos-mobile)
 
 ### Sushi Bom digital menu
 
