@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -30,12 +30,12 @@
     <header class="header">
     <div class="container nav-container">
 
-   <a href="#" class="logo" title="Ahmad Maarouf" aria-label="Ahmad Maarouf">
-    <img src="./favicon-32x32.png?v=20" alt="Ahmad Maarouf Logo" class="logo-img">
-    <span class="logo-tooltip">Ahmad Maarouf</span>
-</a>
+        <a href="#hero" class="portfolio-brand">
+            <img src="./favicon-32x32.png?v=20" alt="" width="32" height="32">
+            <span>Ahmad Maarouf</span>
+        </a>
 
-        <nav class="navbar" id="navbar">
+        <nav class="navbar" id="navbar" aria-label="Main navigation">
                 <a href="#hero" class="nav-link active">Home</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#about" class="nav-link">About</a>
@@ -45,11 +45,25 @@
             </nav>
             
             <div class="nav-actions">
+                <div class="style-customizer" id="style-customizer">
+                    <button class="customizer-toggle" id="customizer-toggle" type="button" aria-label="Choose accent color" aria-expanded="false" aria-controls="accent-options">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                    <div class="customizer-content" id="accent-options">
+                        <h4>Accent color</h4>
+                        <div class="accent-options">
+                            <button class="accent-btn violet active" data-accent-val="violet" aria-label="Violet Accent"></button>
+                            <button class="accent-btn cyan" data-accent-val="cyan" aria-label="Cyan Accent"></button>
+                            <button class="accent-btn emerald" data-accent-val="emerald" aria-label="Emerald Accent"></button>
+                            <button class="accent-btn amber" data-accent-val="amber" aria-label="Amber Accent"></button>
+                        </div>
+                    </div>
+                </div>
                 <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
                     <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
                 </button>
-                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-controls="navbar" aria-expanded="false">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -57,22 +71,6 @@
             </div>
         </div>
     </header>
-
-    <!-- Style Customizer Panel -->
-    <div class="style-customizer" id="style-customizer">
-        <button class="customizer-toggle" id="customizer-toggle" aria-label="Customize Style">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
-        </button>
-        <div class="customizer-content">
-            <h4>Customize Accent</h4>
-            <div class="accent-options">
-                <button class="accent-btn violet active" data-accent-val="violet" aria-label="Violet Accent"></button>
-                <button class="accent-btn cyan" data-accent-val="cyan" aria-label="Cyan Accent"></button>
-                <button class="accent-btn emerald" data-accent-val="emerald" aria-label="Emerald Accent"></button>
-                <button class="accent-btn amber" data-accent-val="amber" aria-label="Amber Accent"></button>
-            </div>
-        </div>
-    </div>
 
     <main>
 
@@ -86,13 +84,12 @@
                         I build web, Flutter, and Windows applications, from the interface to the API. I’m based in Beirut and interested in remote software development roles.
                     </p>
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#projects" class="btn btn-primary">View projects</a>
                         <a href="walkthroughs.html" class="btn btn-outline">Watch demos</a>
                     </div>
                 </div>
                 
                 <div class="hero-image-container">
-                    <div class="avatar-glow"></div>
                     <div class="avatar-border">
                         <img src="assets/theonetwothreer.jpg" alt="Ahmad Maarouf" class="profile-avatar">
                     </div>
@@ -114,7 +111,7 @@
                 <div class="projects-grid">
                     <article class="project-card card scroll-reveal" data-category="app" id="attendance-desk">
                         <a class="project-art project-preview" href="walkthroughs.html#attendance-desk" aria-label="Watch the Attendance Desk Windows walkthrough">
-                            <img src="assets/attendance-desk-thumb.jpg" alt="" width="1280" height="720">
+                            <img src="assets/attendance-desk-thumb.jpg?v=2" alt="" width="1280" height="720">
                             <span class="preview-play" aria-hidden="true"></span>
                         </a>
                         <div class="project-info">
@@ -128,7 +125,7 @@
 
                     <article class="project-card card scroll-reveal" data-category="app" id="attendance-mobile">
                         <a class="project-art project-preview" href="walkthroughs.html#attendance-mobile" aria-label="Watch the Attendance Mobile walkthrough">
-                            <img src="assets/attendance-mobile-thumb.jpg" alt="" width="1280" height="720">
+                            <img src="assets/attendance-mobile-thumb.jpg?v=2" alt="" width="1280" height="720">
                             <span class="preview-play" aria-hidden="true"></span>
                         </a>
                         <div class="project-info">
@@ -142,7 +139,7 @@
 
                     <article class="project-card card scroll-reveal" data-category="app">
                         <a class="project-art project-preview" href="walkthroughs.html#pos-web" aria-label="Watch the POS Demo web walkthrough">
-                            <img src="assets/pos-web-thumb.jpg" alt="" width="1280" height="720">
+                            <img src="assets/pos-web-thumb.jpg?v=2" alt="" width="1280" height="720">
                             <span class="preview-play" aria-hidden="true"></span>
                         </a>
                         <div class="project-info">
@@ -159,7 +156,7 @@
 
                     <article class="project-card card scroll-reveal" data-category="app" id="video-generation">
                         <a class="project-art project-preview" href="walkthroughs.html#maaroufgen" aria-label="Watch the MaaroufGen export">
-                            <img src="assets/maaroufgen-thumb.jpg" alt="" width="1280" height="720">
+                            <img src="assets/maaroufgen-thumb.jpg?v=2" alt="" width="1280" height="720">
                             <span class="preview-play" aria-hidden="true"></span>
                         </a>
                         <div class="project-info">
@@ -173,7 +170,7 @@
 
                     <article class="project-card card scroll-reveal" data-category="site">
                         <a class="project-art project-preview" href="https://sushibom.vercel.app" aria-label="Visit the Sushi Bom homepage">
-                            <img src="assets/sushibom-home-thumb.jpg" alt="" width="1280" height="720" loading="lazy">
+                            <img src="assets/sushibom-home-thumb.jpg?v=2" alt="" width="1280" height="720" loading="lazy">
                         </a>
                         <div class="project-info">
                             <span class="project-tag">Website and mobile app</span>
@@ -186,7 +183,7 @@
 
                     <article class="project-card card scroll-reveal" data-category="site">
                         <a class="project-art project-preview" href="https://www.3ppharma.com.lb/" aria-label="Visit the 3P Pharma homepage">
-                            <img src="assets/3ppharma-home-thumb.jpg" alt="" width="1280" height="720" loading="lazy">
+                            <img src="assets/3ppharma-home-thumb.jpg?v=2" alt="" width="1280" height="720" loading="lazy">
                         </a>
                         <div class="project-info">
                             <span class="project-tag">Corporate website</span>
@@ -204,8 +201,7 @@
         <section id="about" class="about-section scroll-reveal">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title">About Me</h2>
-                    <div class="title-underline"></div>
+                    <h2 class="section-title">About</h2>
                 </div>
                 
                 <div class="about-grid">
@@ -282,8 +278,7 @@
         <section id="experience" class="experience-section scroll-reveal">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title">My Journey</h2>
-                    <div class="title-underline"></div>
+                    <h2 class="section-title">Experience</h2>
                 </div>
                 
                 <div class="timeline-tabs">
@@ -364,7 +359,6 @@
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title">Technical skills</h2>
-                    <div class="title-underline"></div>
                 </div>
                 <div class="skills-summary">
                     <article class="card">
@@ -387,8 +381,7 @@
         <section id="contact" class="contact-section scroll-reveal">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title">Get In Touch</h2>
-                    <div class="title-underline"></div>
+                    <h2 class="section-title">Contact</h2>
                 </div>
                 
                 <div class="contact-grid">
@@ -485,6 +478,6 @@
 
     <!-- EmailJS SDK (sends email directly from browser via Gmail SMTP, no backend needed) -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>

@@ -27,14 +27,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const customizerToggle = document.getElementById('customizer-toggle');
 
     if (customizerToggle && customizer) {
+        const setCustomizer = (open) => {
+            customizer.classList.toggle('active', open);
+            customizerToggle.setAttribute('aria-expanded', String(open));
+        };
         customizerToggle.addEventListener('click', () => {
-            customizer.classList.toggle('active');
+            setCustomizer(!customizer.classList.contains('active'));
+        });
+        customizer.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && customizer.classList.contains('active')) {
+                setCustomizer(false);
+                customizerToggle.focus();
+            }
         });
 
         // Close customizer if clicking outside
         document.addEventListener('click', (e) => {
             if (!customizer.contains(e.target) && customizer.classList.contains('active')) {
-                customizer.classList.remove('active');
+                setCustomizer(false);
             }
         });
     }
@@ -76,17 +86,13 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => {
         // 1. Scroll Progress Bar
         const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        if (windowHeight > 0) {
+        if (progressBar && windowHeight > 0) {
             const scrollPercentage = (window.scrollY / windowHeight) * 100;
             progressBar.style.width = scrollPercentage + '%';
         }
 
         // 2. Sticky Header shadow
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
+        header?.classList.toggle('scrolled', window.scrollY > 50);
 
         // 3. Navigation link highlighting based on active section
         let currentSectionId = '';
@@ -117,7 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (menuToggle && navbar) {
         menuToggle.addEventListener('click', () => {
             menuToggle.classList.toggle('active');
-            navbar.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded', String(navbar.classList.toggle('active')));
         });
 
         // Close mobile navbar on navLink click
@@ -125,6 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
             link.addEventListener('click', () => {
                 menuToggle.classList.remove('active');
                 navbar.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
             });
         });
     }
