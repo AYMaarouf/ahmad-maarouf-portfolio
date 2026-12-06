@@ -10,17 +10,17 @@ I built the 3PPharma company website, including its product catalog and product 
 
 [Visit 3ppharma.com.lb](https://www.3ppharma.com.lb/)
 
-### Cubix attendance and payroll
+### Attendance Desk
 
 My work spans a Delphi desktop application backed by PostgreSQL, a Flutter employee app, and a TypeScript mobile API. It also includes a utility for synchronizing attendance logs and a Python service for connecting to attendance devices.
 
-[Try the attendance review demo](https://aymaarouf.github.io/operations-demos/#attendance-heading)
+[Watch the Flutter employee app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#attendance-desk)
 
 ### Zad point of sale
 
 My work spans a FastAPI backend, a React frontend, and a Flutter mobile app. The POS system handles checkout, invoicing, and stock and payment workflows.
 
-[Try the POS checkout demo](https://aymaarouf.github.io/operations-demos/#pos-heading)
+[Watch the desktop web app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#zad-web) · [Watch the Flutter salesman app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#zad-mobile)
 
 ### Sushi Bom digital menu
 
@@ -28,7 +28,7 @@ A mobile-friendly restaurant menu website.
 
 [View the menu](https://sushibom.vercel.app)
 
-The attendance and POS demos use fictional data. Source repositories for these business applications are private.
+The walkthroughs use screens captured from the apps running against local test databases with fictional data.
 
 ## Video Generation
 
