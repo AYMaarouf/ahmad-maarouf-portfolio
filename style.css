@@ -1694,7 +1694,6 @@ html { scroll-padding-top: 5.75rem; }
     transform: translateX(.08rem);
 }
 
-.project-card-compact .project-info { padding-top: clamp(1.55rem, 4vw, 2.75rem); }
 .project-card.show { animation: fadeIn .38s ease-out both; }
 .project-card.show:nth-child(3n + 2) { animation-delay: .045s; }
 .project-card.show:nth-child(3n + 3) { animation-delay: .09s; }
