@@ -14,6 +14,8 @@ I built the 3PPharma company website, including its product catalog and product 
 
 I built the Windows desktop app for employee time tracking, timesheets, and payroll using Delphi and PostgreSQL.
 
+[Watch the Attendance Desk Windows walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#attendance-desk)
+
 ### Attendance Mobile
 
 I built the Flutter employee app and its TypeScript API for reviewing time records, checking leave balances, and submitting leave requests.
