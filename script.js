@@ -130,55 +130,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ==========================================================================
-       HERO TEXT TYPEWRITER ANIMATION
-       ========================================================================== */
-    const typewriterElement = document.getElementById('typewriter');
-    const professions = [
-        'Web Applications.',
-        'Smart Systems.',
-        'Generated Videos.',
-        'React Experiences.',
-        'ML-Powered Tools.'
-    ];
-    let phraseIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-    let typingSpeed = 100;
-
-    function handleTyping() {
-        if (!typewriterElement) return;
-
-        const currentPhrase = professions[phraseIndex];
-
-        if (isDeleting) {
-            typewriterElement.textContent = currentPhrase.substring(0, charIndex - 1);
-            charIndex--;
-            typingSpeed = 50; // Delete faster
-        } else {
-            typewriterElement.textContent = currentPhrase.substring(0, charIndex + 1);
-            charIndex++;
-            typingSpeed = 120; // Normal typing speed
-        }
-
-        if (!isDeleting && charIndex === currentPhrase.length) {
-            // Finished typing word, wait before deleting
-            isDeleting = true;
-            typingSpeed = 1500; 
-        } else if (isDeleting && charIndex === 0) {
-            // Finished deleting word, move to next
-            isDeleting = false;
-            phraseIndex = (phraseIndex + 1) % professions.length;
-            typingSpeed = 500; // Pause before typing next word
-        }
-
-        setTimeout(handleTyping, typingSpeed);
-    }
-
-    if (typewriterElement) {
-        handleTyping();
-    }
-
-    /* ==========================================================================
        INTERACTIVE EXPERIENCE & EDUCATION TIMELINE SWITCHER
        ========================================================================== */
     const tabButtons = document.querySelectorAll('.tab-btn');
@@ -230,23 +181,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const filterBtns = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
 
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            const filterValue = btn.getAttribute('data-filter');
+    filterBtns.forEach(button => {
+        button.addEventListener('click', () => {
+            filterBtns.forEach(filter => {
+                const selected = filter === button;
+                filter.classList.toggle('active', selected);
+                filter.setAttribute('aria-pressed', String(selected));
+            });
 
             projectCards.forEach(card => {
-                const category = card.getAttribute('data-category');
-                
-                if (filterValue === 'all' || category === filterValue) {
-                    card.classList.remove('hide');
-                    card.classList.add('show');
-                } else {
-                    card.classList.add('hide');
-                    card.classList.remove('show');
-                }
+                const show = button.dataset.filter === 'all' || card.dataset.category === button.dataset.filter;
+                card.hidden = !show;
+                card.classList.toggle('show', show);
             });
         });
     });
@@ -256,7 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
        ========================================================================== */
     const scrollRevealElements = document.querySelectorAll('.scroll-reveal');
 
-    if ('IntersectionObserver' in window) {
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -266,11 +212,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
         }, {
-            threshold: 0.15,
-            rootMargin: '0px 0px -50px 0px' // Trigger slightly before element is in full view
+            threshold: 0.06,
+            rootMargin: '0px 0px -12px 0px'
         });
 
-        scrollRevealElements.forEach(el => revealObserver.observe(el));
+        scrollRevealElements.forEach(el => {
+            if (el.getBoundingClientRect().top >= window.innerHeight) el.classList.add('will-reveal');
+            revealObserver.observe(el);
+        });
     } else {
         // Fallback if browser doesn't support IntersectionObserver
         scrollRevealElements.forEach(el => el.classList.add('active'));

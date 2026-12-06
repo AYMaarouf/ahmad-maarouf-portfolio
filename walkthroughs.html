@@ -3,49 +3,61 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Walkthroughs of Ahmad Maarouf’s attendance and point-of-sale applications using fictional data.">
-    <title>App walkthroughs | Ahmad Maarouf</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        .walkthroughs { max-width: 820px; margin-inline: auto; padding: 3rem 1.5rem 4rem; }
-        .walkthroughs h1 { margin: 1rem 0 .5rem; }
-        .walkthroughs article { margin-top: 2rem; scroll-margin-top: 1rem; }
-        .walkthroughs h2 { margin-bottom: .5rem; }
-        .walkthroughs article p { margin-bottom: 1rem; }
-        .walkthroughs video { display: block; width: 100%; aspect-ratio: 3 / 2; background: #101a24; }
-    </style>
+    <meta name="description" content="Watch Ahmad Maarouf’s software project walkthroughs.">
+    <title>Project walkthroughs | Ahmad Maarouf</title>
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <main class="walkthroughs">
-        <a class="project-live-link" href="index.html#projects">Back to projects</a>
-        <h1>App walkthroughs</h1>
-        <p>I built these applications at 3P Pharma. The walkthroughs use demo branding and real app screens connected to local databases with fictional data.</p>
+        <a class="project-live-link" href="index.html#projects">← Back to projects</a>
+        <h1>Project walkthroughs</h1>
+        <p class="walkthrough-intro">The attendance and sales apps run against local databases with fictional records.</p>
+        <div class="walkthrough-grid">
+            <article class="card" id="attendance-mobile">
+                <video controls playsinline preload="none" poster="assets/attendance-mobile-thumb.jpg" aria-label="Attendance Mobile walkthrough">
+                    <source src="assets/attendance-mobile-walkthrough.mp4" type="video/mp4">
+                    <a href="assets/attendance-mobile-walkthrough.mp4">Open the Attendance Mobile video</a>
+                </video>
+                <div class="walkthrough-copy">
+                    <h2>Attendance Mobile</h2>
+                    <p>Review time records, check leave balances, and submit a leave request in the web build of the Flutter employee app.</p>
+                </div>
+            </article>
 
-        <article class="card" id="attendance-desk">
-            <h2>Attendance Desk · Employee app</h2>
-            <p>The Flutter app’s sign-in, time records, leave balances, and submitting a leave request. Captured from the web build of the mobile app.</p>
-            <video controls playsinline preload="none" poster="assets/attendance-desk-poster.jpg" aria-label="Attendance Desk employee app walkthrough">
-                <source src="assets/attendance-desk-walkthrough.mp4" type="video/mp4">
-                <a href="assets/attendance-desk-walkthrough.mp4">Open the Attendance Desk video</a>
-            </video>
-        </article>
+            <article class="card" id="zad-web">
+                <video controls playsinline preload="none" poster="assets/zad-web-thumb.jpg" aria-label="Zad desktop web app walkthrough">
+                    <source src="assets/zad-web-walkthrough.mp4?v=2" type="video/mp4">
+                    <a href="assets/zad-web-walkthrough.mp4?v=2">Open the Zad web video</a>
+                </video>
+                <div class="walkthrough-copy">
+                    <h2>Zad · Web app</h2>
+                    <p>View the sales dashboard, invoice history, invoice details, and warehouse stock.</p>
+                </div>
+            </article>
 
-        <article class="card" id="zad-web">
-            <h2>Zad · Desktop web app</h2>
-            <p>The sales dashboard, invoice history, invoice details, and warehouse stock in the real POS web app.</p>
-            <video controls playsinline preload="none" poster="assets/zad-web-poster.jpg?v=2" aria-label="Zad desktop web app walkthrough">
-                <source src="assets/zad-web-walkthrough.mp4?v=2" type="video/mp4">
-                <a href="assets/zad-web-walkthrough.mp4?v=2">Open the Zad web video</a>
-            </video>
-        </article>
-        <article class="card" id="zad-mobile">
-            <h2>Zad · Salesman app</h2>
-            <p>The Flutter workspace for a route salesman, including assigned vehicle stock, invoice history, and payment status. Captured from the web build of the mobile app.</p>
-            <video controls playsinline preload="none" poster="assets/zad-mobile-poster.jpg?v=2" aria-label="Zad salesman app walkthrough">
-                <source src="assets/zad-mobile-walkthrough.mp4?v=2" type="video/mp4">
-                <a href="assets/zad-mobile-walkthrough.mp4?v=2">Open the Zad mobile video</a>
-            </video>
-        </article>
+            <article class="card" id="zad-mobile">
+                <video controls playsinline preload="none" poster="assets/zad-mobile-thumb.jpg" aria-label="Zad salesman app walkthrough">
+                    <source src="assets/zad-mobile-walkthrough.mp4?v=2" type="video/mp4">
+                    <a href="assets/zad-mobile-walkthrough.mp4?v=2">Open the Zad mobile video</a>
+                </video>
+                <div class="walkthrough-copy">
+                    <h2>Zad · Mobile app</h2>
+                    <p>View assigned vehicle stock, invoice history, and payment status in the web build of the Flutter salesman app.</p>
+                </div>
+            </article>
+
+            <article class="card" id="maaroufgen">
+                <video controls playsinline preload="none" poster="assets/maaroufgen-thumb.jpg" aria-label="MaaroufGen video export">
+                    <source src="assets/maaroufgen-demo.mp4" type="video/mp4">
+                    <a href="assets/maaroufgen-demo.mp4">Open the MaaroufGen export</a>
+                </video>
+                <div class="walkthrough-copy">
+                    <h2>MaaroufGen · Generated video</h2>
+                    <p>A silent excerpt from a completed export in my local Windows video-generation app.</p>
+                </div>
+            </article>
+        </div>
+        <p id="attendance-desk" class="walkthrough-note"><a class="project-live-link" href="index.html#attendance-desk">Attendance Desk · Windows project <span aria-hidden="true">↗</span></a></p>
     </main>
 </body>
 </html>

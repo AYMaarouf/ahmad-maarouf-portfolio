@@ -12,9 +12,13 @@ I built the 3PPharma company website, including its product catalog and product 
 
 ### Attendance Desk
 
-My work spans a Delphi desktop application backed by PostgreSQL, a Flutter employee app, and a TypeScript mobile API. It also includes a utility for synchronizing attendance logs and a Python service for connecting to attendance devices.
+I built the Windows desktop app for employee time tracking, timesheets, and payroll using Delphi and PostgreSQL.
 
-[Watch the Flutter employee app walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#attendance-desk)
+### Attendance Mobile
+
+I built the Flutter employee app and its TypeScript API for reviewing time records, checking leave balances, and submitting leave requests.
+
+[Watch the Attendance Mobile walkthrough](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#attendance-mobile)
 
 ### Zad point of sale
 
@@ -36,9 +40,9 @@ The walkthroughs use screens captured from the apps running against local test d
 
 I built a local Windows desktop video generator with a React interface, a Node.js backend, and an FFmpeg export pipeline. It supports prompt-based generation, reference frames, and multi-shot projects. The preview below is a silent excerpt from a completed MaaroufGen export.
 
-[![Preview of the MaaroufGen export](assets/maaroufgen-poster.jpg)](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation)
+[![Preview of the MaaroufGen export](assets/maaroufgen-thumb.jpg)](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#maaroufgen)
 
-[Watch the demo](https://aymaarouf.github.io/ahmad-maarouf-portfolio/#video-generation) · [MP4 in this repository](assets/maaroufgen-demo.mp4)
+[Watch the demo](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#maaroufgen) · [MP4 in this repository](assets/maaroufgen-demo.mp4)
 
 ## Files
 
