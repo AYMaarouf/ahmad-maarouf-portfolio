@@ -40,7 +40,7 @@ The walkthroughs use screens captured from the apps running against local test d
 
 ### MaaroufGen
 
-I built a local Windows desktop video generator with a React interface, a Node.js backend, and an FFmpeg export pipeline. It supports prompt-based generation, reference frames, and multi-shot projects. The preview below is a silent excerpt from a completed MaaroufGen export.
+I built a local Windows desktop video generator with a React interface, a Node.js backend, and an FFmpeg export pipeline. It supports prompt-based generation, reference frames, and multi-shot projects. The preview below shows Arabic dialogue and lip sync from a local production test.
 
 [![Preview of the MaaroufGen export](assets/maaroufgen-thumb.jpg)](https://aymaarouf.github.io/ahmad-maarouf-portfolio/walkthroughs.html#maaroufgen)
 
