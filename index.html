@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -84,7 +84,7 @@
                         I build web, Flutter, and Windows applications, from the user interface to the APIs and databases behind it. My work includes a live point-of-sale system for sales and inventory, and an attendance and payroll platform with a mobile app for employee leave requests.
                     </p>
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View projects</a>
+                        <a href="#projects" class="btn btn-primary">View selected projects</a>
                         <a href="walkthroughs.html" class="btn btn-outline">Watch demos</a>
                     </div>
                 </div>
@@ -100,9 +100,12 @@
         <section id="projects" class="projects-section" aria-labelledby="projects-title">
             <div class="container">
                 <div class="projects-heading">
-                    <h2 class="section-title" id="projects-title">Selected projects</h2>
+                    <div>
+                        <h2 class="section-title" id="projects-title">Selected projects</h2>
+                        <p class="projects-intro">A selection of the apps and websites I’ve built. <a href="https://github.com/aymaarouf">Explore more on GitHub</a>.</p>
+                    </div>
                     <div class="filter-controls" role="group" aria-label="Filter projects">
-                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All projects</button>
+                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
                         <button type="button" class="filter-btn" data-filter="app" aria-pressed="false">Apps</button>
                         <button type="button" class="filter-btn" data-filter="site" aria-pressed="false">Websites</button>
                     </div>
@@ -199,7 +202,6 @@
                         </div>
                     </article>
                 </div>
-                <p class="project-profile-link"><a href="https://github.com/aymaarouf" class="project-action project-action-secondary">More on GitHub <span aria-hidden="true">↗</span></a></p>
             </div>
         </section>
 
